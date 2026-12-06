@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.birowo.client.core.config.BlockListValueTest" tests="12" skipped="0" failures="0" errors="0" timestamp="2026-12-06T13:53:44.761Z" hostname="codespaces-96405b" time="0.503">
+  <properties/>
+  <testcase name="blockTracerUsesItsOwnColourUnlessOverridden()" classname="com.birowo.client.core.config.BlockListValueTest" time="0.09"/>
+  <testcase name="readsAListThatWasWrittenBeforeTheBlocksHadColours()" classname="com.birowo.client.core.config.BlockListValueTest" time="0.174"/>
+  <testcase name="keepsTheBlocksItWasGiven()" classname="com.birowo.client.core.config.BlockListValueTest" time="0.049"/>
+  <testcase name="keepsTheDefaultWhenTheFileIsBroken()" classname="com.birowo.client.core.config.BlockListValueTest" time="0.016"/>
+  <testcase name="givesEveryBlockTheColourItHasByDefault()" classname="com.birowo.client.core.config.BlockListValueTest" time="0.003"/>
+  <testcase name="readsABlockThatHasNoWayOfItsOwn()" classname="com.birowo.client.core.config.BlockListValueTest" time="0.016"/>
+  <testcase name="addingOrRemovingABlockChangesTheSetOfBlockKinds()" classname="com.birowo.client.core.config.BlockListValueTest" time="0.015"/>
+  <testcase name="showsHowManyBlocksAreChosen()" classname="com.birowo.client.core.config.BlockListValueTest" time="0.046"/>
+  <testcase name="enderChestDefaultColourIsPurple()" classname="com.birowo.client.core.config.BlockListValueTest" time="0.016"/>
+  <testcase name="changingBlockColoursDoesNotChangeTheSetOfBlockKinds()" classname="com.birowo.client.core.config.BlockListValueTest" time="0.006"/>
+  <testcase name="keepsTheWayEveryBlockIsShown()" classname="com.birowo.client.core.config.BlockListValueTest" time="0.025"/>
+  <testcase name="survivesTheConfigFile()" classname="com.birowo.client.core.config.BlockListValueTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

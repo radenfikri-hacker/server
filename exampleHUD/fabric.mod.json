@@ -1,0 +1,25 @@
+{
+	"schemaVersion": 1,
+	"id": "fakevape",
+	"version": "26.1.2-1.2.0",
+	"name": "FakeVape V4",
+	"description": "A purely cosmetic fake-HUD overlay. Renders an editable, recolorable list of decorative module names under a VAPE V4 logo. No gameplay functionality whatsoever.",
+	"authors": [
+		"gammagames"
+	],
+	"contact": {},
+	"license": "MIT",
+	"icon": "assets/fakevape/textures/gui/vape.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"com.fakevape.FakeVapeClient"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~26.1.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

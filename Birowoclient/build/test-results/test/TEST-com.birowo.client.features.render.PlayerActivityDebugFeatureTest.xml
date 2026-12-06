@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.birowo.client.features.render.PlayerActivityDebugFeatureTest" tests="8" skipped="0" failures="0" errors="0" timestamp="2026-12-06T13:53:47.894Z" hostname="codespaces-96405b" time="0.043">
+  <properties/>
+  <testcase name="ranksOnlyRepeatedOrCombinedActivitySignals()" classname="com.birowo.client.features.render.PlayerActivityDebugFeatureTest" time="0.008"/>
+  <testcase name="countsOnlyItemEntitiesNotPreviouslySeenInTheChunk()" classname="com.birowo.client.features.render.PlayerActivityDebugFeatureTest" time="0.001"/>
+  <testcase name="reportsChangedBlockCountAndActualVerticalRange()" classname="com.birowo.client.features.render.PlayerActivityDebugFeatureTest" time="0.009"/>
+  <testcase name="identifiesPistonSoundEvents()" classname="com.birowo.client.features.render.PlayerActivityDebugFeatureTest" time="0.003"/>
+  <testcase name="ignoresBlockChangesAtRecentlyMinedPositionsOnly()" classname="com.birowo.client.features.render.PlayerActivityDebugFeatureTest" time="0.0"/>
+  <testcase name="categorizesChestOpenPistonAndOtherUndergroundSounds()" classname="com.birowo.client.features.render.PlayerActivityDebugFeatureTest" time="0.008"/>
+  <testcase name="ignoresSurfaceActivity()" classname="com.birowo.client.features.render.PlayerActivityDebugFeatureTest" time="0.001"/>
+  <testcase name="suppressesWeakActivityAndUsesScoreBasedChunkColors()" classname="com.birowo.client.features.render.PlayerActivityDebugFeatureTest" time="0.003"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

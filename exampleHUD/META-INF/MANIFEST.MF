@@ -1,0 +1,21 @@
+Manifest-Version: 1.0
+Fabric-Loom-Client-Only-Entries: com/fakevape/command/FakeVapeCommand.cl
+ ass;com/fakevape/config/ColorMode.class;com/fakevape/config/FakeVapeCon
+ fig$1.class;com/fakevape/config/FakeVapeConfig$Data.class;com/fakevape/
+ config/FakeVapeConfig.class;com/fakevape/config/SortMode.class;com/fake
+ vape/FakeVapeClient.class;com/fakevape/hud/OverlayRenderer$Box.class;co
+ m/fakevape/hud/OverlayRenderer$Metrics.class;com/fakevape/hud/OverlayRe
+ nderer.class;com/fakevape/screen/ColorWheelWidget.class;com/fakevape/sc
+ reen/FakeVapeScreen.class;com/fakevape/screen/FvSlider.class;com/fakeva
+ pe/util/ColorUtil.class
+Fabric-Loom-Split-Environment: true
+Fabric-Mapping-Namespace: official
+Fabric-Gradle-Version: 9.5.1
+Fabric-Loom-Version: 1.17.12
+Fabric-Mixin-Compile-Extensions-Version: 0.6.0
+Fabric-Minecraft-Version: 26.1.2
+Fabric-Tiny-Remapper-Version: 0.14.0
+Fabric-Loader-Version: 0.19.3
+Fabric-Mixin-Version: 0.17.3+mixin.0.8.7
+Fabric-Mixin-Group: net.fabricmc
+

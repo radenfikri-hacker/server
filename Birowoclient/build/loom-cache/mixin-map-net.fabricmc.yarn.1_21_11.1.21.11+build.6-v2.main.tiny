@@ -1,0 +1,2 @@
+v1	named	intermediary
+FIELD	com/birowo/client/platform/mixin/GameRendererTotemAnimationMixin	Lnet/minecraft/client/gui/hud/InGameOverlayRenderer;	overlayRenderer	field_59967

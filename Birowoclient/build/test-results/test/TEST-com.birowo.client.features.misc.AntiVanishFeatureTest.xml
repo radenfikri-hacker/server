@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.birowo.client.features.misc.AntiVanishFeatureTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-06T13:53:47.465Z" hostname="codespaces-96405b" time="0.114">
+  <properties/>
+  <testcase name="confirmsAPluginVanishOnlyAfterTheTabHideGracePeriod()" classname="com.birowo.client.features.misc.AntiVanishFeatureTest" time="0.005"/>
+  <testcase name="confirmsOnlyAFormerlyListedPlayerWhoseEntityRemainsAfterGracePeriod()" classname="com.birowo.client.features.misc.AntiVanishFeatureTest" time="0.002"/>
+  <testcase name="zeroDistanceLimitMeansUnlimitedRange()" classname="com.birowo.client.features.misc.AntiVanishFeatureTest" time="0.1"/>
+  <testcase name="maximumDistanceIncludesTheBoundaryButRejectsPlayersBeyondIt()" classname="com.birowo.client.features.misc.AntiVanishFeatureTest" time="0.001"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.birowo.client.platform.combat.NameHiderControllerTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-06T13:53:47.996Z" hostname="codespaces-96405b" time="0.726">
+  <properties/>
+  <testcase name="replacesTheNameInsideRenderedText()" classname="com.birowo.client.platform.combat.NameHiderControllerTest" time="0.049"/>
+  <testcase name="replacesTheNameAcrossOrderedTextStyleRuns()" classname="com.birowo.client.platform.combat.NameHiderControllerTest" time="0.666"/>
+  <testcase name="replaceAllCanBeDisabledWithoutChangingTheLocalDisplayName()" classname="com.birowo.client.platform.combat.NameHiderControllerTest" time="0.002"/>
+  <testcase name="replacesEveryOccurrenceInPlainText()" classname="com.birowo.client.platform.combat.NameHiderControllerTest" time="0.001"/>
+  <testcase name="keepsTextUnchangedWhenDisabled()" classname="com.birowo.client.platform.combat.NameHiderControllerTest" time="0.002"/>
+  <testcase name="replaceAllUsesTheConfiguredNameForEveryOccurrence()" classname="com.birowo.client.platform.combat.NameHiderControllerTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

@@ -1,0 +1,12 @@
+Rotasi server	Di-set langsung via ServerRotation.set()	Dikelola terpusat oleh RotationManager
+Fisika player	Mengikuti kamera client	Mengikuti rotasi server via physicsYawOverride
+Urutan packet	Attack bisa mendahului rotasi	Rotasi dikonfirmasi minimal 1 tick sebelum attack
+stopAiming	Reset paksa ke rotasi kamera	Interpolasi balik perlahan, clear hanya jika sudah sejajar
+Third-person	Memaksa silent rotation	Silent rotation murni dari setting silent
+hitResult	Tidak disinkronkan	Diperbarui dengan rotasi server agar konsisten
+
+Untuk third-person, tetap update visualHeadYaw/visualHeadPitch dari rotasi server hanya untuk rendering model, tetapi packet rotasi tetap mengikuti rotasi kamera (non-silent) jika silent tidak dicentang.
+
+Jika silent dicentang di third-person, maka physicsYawOverride dan RotationManager harus aktif penuh, sama seperti first-person.
+
+Dengan kata lain: silentRotation sepenuhnya ditentukan oleh setting silent, bukan oleh perspective.

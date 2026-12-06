@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.birowo.client.core.gui.VanishAlertTimelineTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-06T13:53:47.115Z" hostname="codespaces-96405b" time="0.027">
+  <properties/>
+  <testcase name="movesThePlayerHeadFromAboveTheScreenToBelowIt()" classname="com.birowo.client.core.gui.VanishAlertTimelineTest" time="0.001"/>
+  <testcase name="revealsTheHeadAndOverlapsTheWarningNearTheEnd()" classname="com.birowo.client.core.gui.VanishAlertTimelineTest" time="0.001"/>
+  <testcase name="fadesTheAlertOutAtTheEnd()" classname="com.birowo.client.core.gui.VanishAlertTimelineTest" time="0.001"/>
+  <testcase name="alertPhasesNeverOverlap()" classname="com.birowo.client.core.gui.VanishAlertTimelineTest" time="0.01"/>
+  <testcase name="showsWatchingMessageBeforeGoodLuck()" classname="com.birowo.client.core.gui.VanishAlertTimelineTest" time="0.001"/>
+  <testcase name="spiralsTheHeadInwardWhileItFalls()" classname="com.birowo.client.core.gui.VanishAlertTimelineTest" time="0.0"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
